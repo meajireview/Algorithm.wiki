@@ -21,7 +21,7 @@ Welcome to the Algorithm wiki!
 |               | sum(A) R sum(B) = nU            |
 
 
-
+------------------------------
 전체/오늘 비율 = sum(B) / sum(A)
 오늘 : 전체 = 7 : 3
 로그인시 추천 비율 U : nU = 7 : 3
